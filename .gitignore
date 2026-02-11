@@ -1,0 +1,72 @@
+# =========================
+# Android / Gradle
+# =========================
+*.apk
+*.aab
+*.ap_
+*.dex
+
+/build/
+/app/build/
+
+# Gradle files
+.gradle/
+local.properties
+
+# =========================
+# Android Studio
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Navigation temp files
+.navigation/
+
+# Capture folder
+captures/
+
+# =========================
+# OS / editor junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Keystores (IMPORTANT)
+# =========================
+*.jks
+*.keystore
+
+# =========================
+# Firebase secrets (optional safety)
+# =========================
+google-services.json
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Native build folders
+# =========================
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# Kotlin/Java compile output
+# =========================
+out/
+
+# =========================
+# IntelliJ cache
+# =========================
+.idea/caches/
+
+# =========================
+# Temporary files
+# =========================
+*.swp
+*~
